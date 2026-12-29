@@ -1,7 +1,6 @@
 'use client';
 
-import Image from 'next/image';
-import { Fragment, useState } from 'react';
+import { useState } from 'react';
 // models
 import { OpenedModal, ProjectProps } from '@models/layout';
 // hooks
@@ -11,6 +10,7 @@ import CheckoutImage from '@assets/CheckoutAPP.jpeg';
 import ManagerImage from '@assets/ManagerAPP.png';
 import { ProjectDetails } from './ModalContent';
 import Modal from './Modal';
+import ProjectsCarousel from './ProjectsCarousel';
 
 const projects: ProjectProps[] = [
   {
@@ -56,47 +56,24 @@ export default function ProjectsSection() {
           </button> */}
         </div>
 
-        <div className="flex flex-col md:flex-row gap-8">
-          {projects.map((project) => (
-            <Fragment key={project.titleKey}>
-              <div className="group w-full">
-                <div className="relative aspect-video rounded-2xl overflow-hidden mb-6 bg-slate-800 border border-slate-700/50">
-                  <Image
-                    alt={project.name || ''}
-                    className="w-full h-full object-fill group-hover:scale-105 transition-transform duration-500"
-                    src={project.thumbnail}
-                  />
-                  <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity" />
-                </div>
-                <div className="flex items-center gap-1">
-                  <h5 className="text-slate-100 text-xl font-bold mb-1">
-                    {t(project.titleKey)}
-                  </h5>
+        <ProjectsCarousel
+          projects={projects}
+          isPaused={openedModal !== null}
+          onOpen={setOpenedModal}
+        />
 
-                  {project.name && (
-                    <span
-                      className="cursor-pointer material-symbols-outlined text-slate-400"
-                      onClick={() => setOpenedModal(project.name!)}
-                    >
-                      info
-                    </span>
-                  )}
-                </div>
-                <p className="text-slate-400">{t(project.tagsKey)}</p>
-              </div>
-
-              <Modal
-                isOpen={openedModal === project.name}
-                closeModal={closeModal}
-                modalContentClassname="p-0!"
-                isCentered
-                size="5xl"
-              >
-                <ProjectDetails project={project} />
-              </Modal>
-            </Fragment>
-          ))}
-        </div>
+        {projects.map((project) => (
+          <Modal
+            key={project.titleKey}
+            isOpen={openedModal === project.name}
+            closeModal={closeModal}
+            modalContentClassname="p-0!"
+            isCentered
+            size="5xl"
+          >
+            <ProjectDetails project={project} />
+          </Modal>
+        ))}
       </div>
     </section>
   );
