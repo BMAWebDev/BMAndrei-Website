@@ -10,15 +10,16 @@
   },
   "dependencies": {
     "@headlessui/react": "^2.2.10",
-    "axios": "^1.13.6",
+    "axios": "^1.22.0",
+    "embla-carousel": "^8.6.0",
     "embla-carousel-autoplay": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
     "embla-carousel-wheel-gestures": "^8.1.0",
     "formik": "^2.4.9",
-    "next": "16.1.6",
+    "next": "16.4.5",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "react-email": "6.9.2",
+    "react-email": "6.11.23",
     "react-toastify": "^11.1.0",
     "resend": "^6.19.0",
     "yup": "^1.7.1"
@@ -29,8 +30,12 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.1.6",
+    "eslint-config-next": "16.4.5",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "resolutions": {
+    "**/htmlparser2/domutils": "^4.1.0",
+    "**/socket.io-adapter/ws": "^8.23.0"
   }
 }
