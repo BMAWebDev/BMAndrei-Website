@@ -7,12 +7,22 @@ import { OpenedModal, ProjectProps } from '@models/layout';
 import { useTranslation } from '@i18n/index';
 // components
 import CheckoutImage from '@assets/CheckoutAPP.jpeg';
+import LumenImage from '@assets/LumenAPP.jpeg';
 import ManagerImage from '@assets/ManagerAPP.png';
 import { ProjectDetails } from './ModalContent';
 import Modal from './Modal';
 import ProjectsCarousel from './ProjectsCarousel';
 
 const projects: ProjectProps[] = [
+  {
+    titleKey: 'projects.lumen.title',
+    tagsKey: 'projects.lumen.tags',
+    thumbnail: LumenImage,
+    name: 'lumen',
+    description: 'projects.lumen.description',
+    url: 'https://lumen.bmawebdev.ro/',
+    ctaTextKey: 'projects.find_more',
+  },
   {
     titleKey: 'projects.manager.title',
     tagsKey: 'projects.manager.tags',

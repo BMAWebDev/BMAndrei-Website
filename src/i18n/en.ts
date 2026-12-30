@@ -40,6 +40,35 @@ const en = {
   'projects.label': 'Portfolio',
   'projects.title': 'Latest Projects',
   'projects.viewAll': 'View Full Portfolio',
+  'projects.lumen.title': 'Lumen',
+  'projects.lumen.tags': 'Personal • Desktop App',
+  'projects.lumen.description': `<p>
+Lumen is a game launcher for dedicated gaming PCs that brings the console experience to your personal computer. It opens automatically when the PC starts and can be used entirely with a controller, and includes:
+</p>
+
+<ul>
+  <li>Automatic launch on system startup</li>
+  <li>Full controller navigation</li>
+  <li>Connecting multiple game platforms</li>
+  <li>A library where you can install, uninstall and play your games</li>
+  <li>Desktop control straight from the controller</li>
+  <li>Interface available in English and Romanian</li>
+</ul>
+
+<p>
+The goal of the project is to let you stay on the couch, controller in hand, from powering on the PC to playing, without needing a mouse or keyboard.
+</p>
+
+<p>
+Tech stack used:
+</p>
+
+<ul>
+  <li>HTML / CSS</li>
+  <li>JavaScript</li>
+  <li>Rust</li>
+</ul>
+`,
   'projects.manager.title': 'Manager App',
   'projects.manager.tags': 'Custom \u2022 Full-stack',
   'projects.manager.description': `<p>

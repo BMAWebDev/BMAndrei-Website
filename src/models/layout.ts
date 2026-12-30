@@ -34,7 +34,7 @@ export interface ConfirmModalContentProps extends ModalProps {
   submitText: string;
 }
 
-export type OpenedModal = 'manager' | 'checkout' | null;
+export type OpenedModal = 'lumen' | 'manager' | 'checkout' | null;
 
 export interface ProjectProps {
   titleKey: TranslationKey;
