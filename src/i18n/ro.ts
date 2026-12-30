@@ -41,6 +41,35 @@ const ro: Record<TranslationKey, string> = {
   'projects.label': 'Portofoliu',
   'projects.title': 'Proiecte Recente',
   'projects.viewAll': 'Vezi Tot Portofoliul',
+  'projects.lumen.title': 'Lumen',
+  'projects.lumen.tags': 'Personal • Desktop App',
+  'projects.lumen.description': `<p>
+Lumen este un launcher de jocuri pentru PC-urile dedicate gaming-ului, care aduce experiența unei console pe calculatorul personal. Se deschide automat la pornirea PC-ului și poate fi folosit în întregime cu controllerul, conținând:
+</p>
+
+<ul>
+  <li>Pornire automată odată cu sistemul</li>
+  <li>Navigare completă cu controllerul</li>
+  <li>Conectarea mai multor platforme de jocuri</li>
+  <li>Librărie din care poți instala, dezinstala și porni jocurile</li>
+  <li>Controlul desktopului direct din controller</li>
+  <li>Interfață disponibilă în română și engleză</li>
+</ul>
+
+<p>
+Scopul proiectului este să poți sta pe canapea, cu controllerul în mână, de la pornirea PC-ului până la joc, fără să ai nevoie de mouse sau tastatură.
+</p>
+
+<p>
+Tech stack folosit:
+</p>
+
+<ul>
+  <li>HTML / CSS</li>
+  <li>Javascript</li>
+  <li>Rust</li>
+</ul>
+`,
   'projects.manager.title': 'Manager App',
   'projects.manager.tags': 'Custom • Full-stack',
   'projects.manager.description': `<p>
